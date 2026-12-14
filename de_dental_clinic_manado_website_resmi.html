@@ -1,0 +1,661 @@
+<!DOCTYPE html>
+<html lang="id" class="scroll-smooth">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>DE Dental Clinic Manado | Perawatan Gigi Modern & Terpercaya</title>
+    <!-- Tailwind CSS -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <!-- Google Fonts: Plus Jakarta Sans & Inter -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Plus+Jakarta+Sans:wght@600;700;800&display=swap" rel="stylesheet">
+    <!-- Font Awesome Icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+    
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    fontFamily: {
+                        sans: ['Inter', 'sans-serif'],
+                        heading: ['Plus Jakarta Sans', 'sans-serif'],
+                    },
+                    colors: {
+                        brand: {
+                            50: '#f0fdfa',
+                            100: '#ccfbf1',
+                            200: '#99f6e4',
+                            500: '#14b8a6',
+                            600: '#0d9488',
+                            700: '#0f766e',
+                            900: '#134e4a',
+                        },
+                        gold: {
+                            400: '#fbbf24',
+                            500: '#f59e0b',
+                        }
+                    }
+                }
+            }
+        }
+    </script>
+</head>
+<body class="bg-slate-50 text-slate-800 antialiased selection:bg-brand-600 selection:text-white">
+
+    <!-- Top Info Bar -->
+    <div class="bg-brand-900 text-teal-50 text-xs sm:text-sm py-2 px-4">
+        <div class="max-w-7xl mx-auto flex flex-col sm:flex-row justify-between items-center gap-2">
+            <div class="flex items-center gap-4">
+                <span class="flex items-center gap-1.5">
+                    <i class="fa-solid fa-location-dot text-brand-500"></i>
+                    Ruko Smart 9, Kawasan Megamas No. 12A, Manado
+                </span>
+            </div>
+            <div class="flex items-center gap-4">
+                <span class="flex items-center gap-1.5">
+                    <i class="fa-regular fa-clock text-brand-500"></i>
+                    Senin – Sabtu: 10.00 – 21.00 WITA
+                </span>
+                <a href="https://instagram.com/dedentalmanado" target="_blank" rel="noopener noreferrer" class="hover:text-brand-200 transition flex items-center gap-1">
+                    <i class="fa-brands fa-instagram"></i> @dedentalmanado
+                </a>
+            </div>
+        </div>
+    </div>
+
+    <!-- Navigation Bar -->
+    <header class="sticky top-0 z-50 bg-white/95 backdrop-blur-md border-b border-slate-200/80 shadow-sm">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="flex justify-between items-center h-20">
+                <!-- Brand Logo -->
+                <a href="#" class="flex items-center gap-3 group">
+                    <div class="w-11 h-11 rounded-xl bg-gradient-to-br from-brand-500 to-brand-700 flex items-center justify-center text-white shadow-md group-hover:scale-105 transition">
+                        <i class="fa-solid fa-tooth text-xl"></i>
+                    </div>
+                    <div>
+                        <span class="font-heading font-extrabold text-xl tracking-tight text-slate-900 block leading-none">DE Dental</span>
+                        <span class="text-xs font-medium text-brand-600 tracking-wider uppercase">Clinic Manado</span>
+                    </div>
+                </a>
+
+                <!-- Desktop Nav -->
+                <nav class="hidden md:flex items-center gap-8 font-medium text-sm text-slate-600">
+                    <a href="#beranda" class="hover:text-brand-600 transition">Beranda</a>
+                    <a href="#tentang" class="hover:text-brand-600 transition">Tentang Kami</a>
+                    <a href="#layanan" class="hover:text-brand-600 transition">Layanan</a>
+                    <a href="#ulasan" class="hover:text-brand-600 transition">Ulasan Pasien</a>
+                    <a href="#lokasi" class="hover:text-brand-600 transition">Lokasi & Jadwal</a>
+                </nav>
+
+                <!-- CTA Button & Mobile Menu Toggle -->
+                <div class="flex items-center gap-3">
+                    <a href="#reservasi" class="hidden sm:inline-flex items-center gap-2 bg-brand-600 hover:bg-brand-700 text-white font-semibold text-sm px-5 py-2.5 rounded-xl shadow-md shadow-brand-600/20 transition transform hover:-translate-y-0.5">
+                        <i class="fa-brands fa-whatsapp text-base"></i>
+                        Reservasi Sekarang
+                    </a>
+                    <button id="mobile-menu-btn" aria-label="Buka Menu" class="md:hidden p-2.5 rounded-xl text-slate-600 hover:bg-slate-100 focus:outline-none">
+                        <i class="fa-solid fa-bars text-xl"></i>
+                    </button>
+                </div>
+            </div>
+        </div>
+
+        <!-- Mobile Menu Dropdown -->
+        <div id="mobile-menu" class="hidden md:hidden bg-white border-t border-slate-100 px-4 pt-2 pb-6 space-y-2 shadow-lg">
+            <a href="#beranda" class="block px-3 py-2.5 rounded-lg text-slate-700 font-medium hover:bg-brand-50 hover:text-brand-600">Beranda</a>
+            <a href="#tentang" class="block px-3 py-2.5 rounded-lg text-slate-700 font-medium hover:bg-brand-50 hover:text-brand-600">Tentang Kami</a>
+            <a href="#layanan" class="block px-3 py-2.5 rounded-lg text-slate-700 font-medium hover:bg-brand-50 hover:text-brand-600">Layanan</a>
+            <a href="#ulasan" class="block px-3 py-2.5 rounded-lg text-slate-700 font-medium hover:bg-brand-50 hover:text-brand-600">Ulasan Pasien</a>
+            <a href="#lokasi" class="block px-3 py-2.5 rounded-lg text-slate-700 font-medium hover:bg-brand-50 hover:text-brand-600">Lokasi & Jadwal</a>
+            <div class="pt-2">
+                <a href="#reservasi" class="flex justify-center items-center gap-2 w-full bg-brand-600 text-white font-semibold py-3 rounded-xl shadow">
+                    <i class="fa-brands fa-whatsapp text-lg"></i> Buat Janji Temu
+                </a>
+            </div>
+        </div>
+    </header>
+
+    <!-- Hero Section -->
+    <section id="beranda" class="relative overflow-hidden bg-gradient-to-b from-brand-50/80 via-white to-slate-50 pt-10 pb-20 lg:pt-16 lg:pb-28">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="grid lg:grid-cols-12 gap-12 items-center">
+                <!-- Left Content -->
+                <div class="lg:col-span-7 space-y-6 text-center lg:text-left">
+                    <div class="inline-flex items-center gap-2 px-3.5 py-1.5 rounded-full bg-white border border-brand-200 shadow-sm text-xs sm:text-sm font-semibold text-brand-700">
+                        <span class="flex items-center text-gold-500">
+                            <i class="fa-solid fa-star"></i> 4.9
+                        </span>
+                        <span class="text-slate-300">|</span>
+                        <span>Dipercaya Ratusan Pasien di Manado</span>
+                    </div>
+
+                    <h1 class="font-heading font-extrabold text-3xl sm:text-5xl lg:text-[3.25rem] text-slate-900 leading-[1.15] tracking-tight">
+                        Wujudkan Senyum Sehat & Percaya Diri di <span class="text-transparent bg-clip-text bg-gradient-to-r from-brand-600 to-teal-500">DE Dental Clinic</span>
+                    </h1>
+
+                    <p class="text-slate-600 text-base sm:text-lg max-w-2xl mx-auto lg:mx-0 leading-relaxed">
+                        Klinik perawatan kesehatan dan estetika gigi modern di jantung Kawasan Megamas Manado. Ditangani oleh dokter gigi berpengalaman dengan peralatan steril dan suasana nyaman.
+                    </p>
+
+                    <div class="flex flex-col sm:flex-row items-center justify-center lg:justify-start gap-4 pt-2">
+                        <a href="#reservasi" class="w-full sm:w-auto inline-flex justify-center items-center gap-2.5 bg-brand-600 hover:bg-brand-700 text-white font-semibold px-7 py-4 rounded-2xl shadow-lg shadow-brand-600/25 transition transform hover:-translate-y-0.5">
+                            <i class="fa-brands fa-whatsapp text-xl"></i>
+                            Konsultasi & Booking Jadwal
+                        </a>
+                        <a href="#layanan" class="w-full sm:w-auto inline-flex justify-center items-center gap-2 bg-white hover:bg-slate-50 text-slate-700 font-semibold px-7 py-4 rounded-2xl border border-slate-200 shadow-sm transition">
+                            Lihat Daftar Layanan
+                        </a>
+                    </div>
+
+                    <!-- Trust Badges -->
+                    <div class="grid grid-cols-3 gap-4 pt-6 border-t border-slate-200/70 max-w-lg mx-auto lg:mx-0">
+                        <div>
+                            <p class="font-heading font-bold text-xl sm:text-2xl text-slate-900">10.00–21.00</p>
+                            <p class="text-xs text-slate-500">Buka Senin – Sabtu</p>
+                        </div>
+                        <div>
+                            <p class="font-heading font-bold text-xl sm:text-2xl text-slate-900">100% Steril</p>
+                            <p class="text-xs text-slate-500">Standar Medis Modern</p>
+                        </div>
+                        <div>
+                            <p class="font-heading font-bold text-xl sm:text-2xl text-slate-900">Megamas</p>
+                            <p class="text-xs text-slate-500">Lokasi Strategis & Nyaman</p>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Right Visual Card -->
+                <div class="lg:col-span-5">
+                    <div class="relative mx-auto max-w-md lg:max-w-none">
+                        <div class="absolute -inset-3 bg-gradient-to-tr from-brand-500/20 to-teal-300/20 rounded-3xl blur-xl"></div>
+                        <div class="relative bg-white p-3 rounded-3xl shadow-xl border border-slate-100">
+                            <img 
+                                src="https://images.unsplash.com/photo-1606811841689-23dfddce3e95?auto=format&fit=crop&w=900&q=80" 
+                                alt="Ruang Perawatan DE Dental Clinic Manado" 
+                                onerror="this.onerror=null; this.src='https://placehold.co/800x900/0d9488/ffffff?text=DE+Dental+Clinic+Manado';"
+                                class="w-full h-[380px] sm:h-[440px] object-cover rounded-2xl"
+                            >
+                            <!-- Floating Card -->
+                            <div class="absolute bottom-7 left-7 right-7 bg-white/95 backdrop-blur-md p-4 rounded-2xl shadow-lg border border-slate-100 flex items-center justify-between gap-4">
+                                <div class="flex items-center gap-3">
+                                    <div class="w-11 h-11 rounded-xl bg-brand-100 text-brand-700 flex items-center justify-center shrink-0">
+                                        <i class="fa-solid fa-calendar-check text-lg"></i>
+                                    </div>
+                                    <div>
+                                        <p class="font-heading font-bold text-sm text-slate-900">Jadwal Fleksibel Hingga Malam</p>
+                                        <p class="text-xs text-slate-500">Cocok untuk perawatan sepulang kerja</p>
+                                    </div>
+                                </div>
+                                <span class="px-2.5 py-1 rounded-lg bg-emerald-100 text-emerald-700 text-xs font-semibold shrink-0">Buka</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Why Choose Us / Tentang Kami -->
+    <section id="tentang" class="py-16 sm:py-24 bg-white">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="text-center max-w-3xl mx-auto mb-14 space-y-3">
+                <span class="text-brand-600 font-semibold text-sm uppercase tracking-wider">Mengapa Memilih Kami</span>
+                <h2 class="font-heading font-extrabold text-2xl sm:text-4xl text-slate-900">Perawatan Gigi Nyaman Tanpa Rasa Cemas</h2>
+                <p class="text-slate-600 text-sm sm:text-base">
+                    Kami mengutamakan kenyamanan pasien dengan pendekatan ramah, penjelasan tindakan yang transparan, serta teknologi kedokteran gigi terkini.
+                </p>
+            </div>
+
+            <div class="grid sm:grid-cols-2 lg:grid-cols-4 gap-6">
+                <!-- Feature 1 -->
+                <div class="p-6 rounded-2xl bg-slate-50 border border-slate-100 hover:border-brand-200 hover:shadow-md transition">
+                    <div class="w-12 h-12 rounded-xl bg-brand-100 text-brand-600 flex items-center justify-center text-xl mb-4">
+                        <i class="fa-solid fa-user-doctor"></i>
+                    </div>
+                    <h3 class="font-heading font-bold text-lg text-slate-900 mb-2">Dokter Profesional</h3>
+                    <p class="text-sm text-slate-600 leading-relaxed">Ditangani oleh dokter gigi berpengalaman dengan komunikasi edukatif dan ramah bagi anak maupun dewasa.</p>
+                </div>
+
+                <!-- Feature 2 -->
+                <div class="p-6 rounded-2xl bg-slate-50 border border-slate-100 hover:border-brand-200 hover:shadow-md transition">
+                    <div class="w-12 h-12 rounded-xl bg-brand-100 text-brand-600 flex items-center justify-center text-xl mb-4">
+                        <i class="fa-solid fa-shield-virus"></i>
+                    </div>
+                    <h3 class="font-heading font-bold text-lg text-slate-900 mb-2">Sterilisasi Ketat</h3>
+                    <p class="text-sm text-slate-600 leading-relaxed">Seluruh instrumen medis melalui proses sterilisasi berlapis dan penggunaan alat sekali pakai demi keamanan pasien.</p>
+                </div>
+
+                <!-- Feature 3 -->
+                <div class="p-6 rounded-2xl bg-slate-50 border border-slate-100 hover:border-brand-200 hover:shadow-md transition">
+                    <div class="w-12 h-12 rounded-xl bg-brand-100 text-brand-600 flex items-center justify-center text-xl mb-4">
+                        <i class="fa-solid fa-clock"></i>
+                    </div>
+                    <h3 class="font-heading font-bold text-lg text-slate-900 mb-2">Buka Hingga 21.00 WITA</h3>
+                    <p class="text-sm text-slate-600 leading-relaxed">Jam operasional panjang dari pagi hingga malam hari memudahkan Anda mengatur jadwal tanpa mengganggu aktivitas.</p>
+                </div>
+
+                <!-- Feature 4 -->
+                <div class="p-6 rounded-2xl bg-slate-50 border border-slate-100 hover:border-brand-200 hover:shadow-md transition">
+                    <div class="w-12 h-12 rounded-xl bg-brand-100 text-brand-600 flex items-center justify-center text-xl mb-4">
+                        <i class="fa-solid fa-map-location-dot"></i>
+                    </div>
+                    <h3 class="font-heading font-bold text-lg text-slate-900 mb-2">Strategis di Megamas</h3>
+                    <p class="text-sm text-slate-600 leading-relaxed">Berlokasi di Ruko Smart 9 Kawasan Megamas yang mudah diakses dengan area parkir luas dan nyaman.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Services Section -->
+    <section id="layanan" class="py-16 sm:py-24 bg-slate-50 border-t border-slate-200/60">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="flex flex-col md:flex-row md:items-end justify-between mb-12 gap-4">
+                <div class="space-y-2">
+                    <span class="text-brand-600 font-semibold text-sm uppercase tracking-wider">Layanan Perawatan</span>
+                    <h2 class="font-heading font-extrabold text-2xl sm:text-4xl text-slate-900">Solusi Lengkap Kesehatan Gigi Anda</h2>
+                </div>
+                <p class="text-slate-600 text-sm sm:text-base max-w-md">
+                    Pilih layanan perawatan sesuai kebutuhan Anda dan konsultasikan langsung dengan tim dokter kami.
+                </p>
+            </div>
+
+            <div class="grid sm:grid-cols-2 lg:grid-cols-3 gap-6">
+                <!-- Service 1 -->
+                <div class="bg-white p-7 rounded-2xl border border-slate-200/80 shadow-sm hover:shadow-lg transition flex flex-col justify-between">
+                    <div>
+                        <div class="w-12 h-12 rounded-2xl bg-teal-50 text-brand-600 flex items-center justify-center text-xl mb-5">
+                            <i class="fa-solid fa-sparkles"></i>
+                        </div>
+                        <h3 class="font-heading font-bold text-xl text-slate-900 mb-2">Scaling & Pembersihan Karang Gigi</h3>
+                        <p class="text-slate-600 text-sm leading-relaxed mb-6">
+                            Pembersihan plak dan karang gigi secara menyeluruh menggunakan alat ultrasonik modern untuk mencegah radang gusi dan bau mulut.
+                        </p>
+                    </div>
+                    <button onclick="selectService('Scaling & Pembersihan Karang Gigi')" class="w-full py-2.5 px-4 rounded-xl bg-brand-50 hover:bg-brand-600 text-brand-700 hover:text-white font-semibold text-sm transition flex items-center justify-center gap-2">
+                        Booking Layanan Ini <i class="fa-solid fa-arrow-right text-xs"></i>
+                    </button>
+                </div>
+
+                <!-- Service 2 -->
+                <div class="bg-white p-7 rounded-2xl border border-slate-200/80 shadow-sm hover:shadow-lg transition flex flex-col justify-between">
+                    <div>
+                        <div class="w-12 h-12 rounded-2xl bg-teal-50 text-brand-600 flex items-center justify-center text-xl mb-5">
+                            <i class="fa-solid fa-wand-magic-sparkles"></i>
+                        </div>
+                        <h3 class="font-heading font-bold text-xl text-slate-900 mb-2">Teeth Whitening (Bleaching)</h3>
+                        <p class="text-slate-600 text-sm leading-relaxed mb-6">
+                            Mencerahkan warna gigi secara aman dan cepat untuk senyum yang lebih putih bersih bercahaya dalam satu kali kunjungan.
+                        </p>
+                    </div>
+                    <button onclick="selectService('Teeth Whitening (Bleaching)')" class="w-full py-2.5 px-4 rounded-xl bg-brand-50 hover:bg-brand-600 text-brand-700 hover:text-white font-semibold text-sm transition flex items-center justify-center gap-2">
+                        Booking Layanan Ini <i class="fa-solid fa-arrow-right text-xs"></i>
+                    </button>
+                </div>
+
+                <!-- Service 3 -->
+                <div class="bg-white p-7 rounded-2xl border border-slate-200/80 shadow-sm hover:shadow-lg transition flex flex-col justify-between">
+                    <div>
+                        <div class="w-12 h-12 rounded-2xl bg-teal-50 text-brand-600 flex items-center justify-center text-xl mb-5">
+                            <i class="fa-solid fa-teeth"></i>
+                        </div>
+                        <h3 class="font-heading font-bold text-xl text-slate-900 mb-2">Ortodonti / Pemasangan Behel</h3>
+                        <p class="text-slate-600 text-sm leading-relaxed mb-6">
+                            Perawatan merapikan susunan gigi dan memperbaiki gigitan menggunakan behel konvensional maupun estetik dengan kontrol rutin terarah.
+                        </p>
+                    </div>
+                    <button onclick="selectService('Ortodonti / Pemasangan Behel')" class="w-full py-2.5 px-4 rounded-xl bg-brand-50 hover:bg-brand-600 text-brand-700 hover:text-white font-semibold text-sm transition flex items-center justify-center gap-2">
+                        Booking Layanan Ini <i class="fa-solid fa-arrow-right text-xs"></i>
+                    </button>
+                </div>
+
+                <!-- Service 4 -->
+                <div class="bg-white p-7 rounded-2xl border border-slate-200/80 shadow-sm hover:shadow-lg transition flex flex-col justify-between">
+                    <div>
+                        <div class="w-12 h-12 rounded-2xl bg-teal-50 text-brand-600 flex items-center justify-center text-xl mb-5">
+                            <i class="fa-solid fa-tooth"></i>
+                        </div>
+                        <h3 class="font-heading font-bold text-xl text-slate-900 mb-2">Tambal Gigi Estetik & Perawatan Saluran Akar</h3>
+                        <p class="text-slate-600 text-sm leading-relaxed mb-6">
+                            Restorasi gigi berlubang dengan bahan komposit sewarna gigi alami serta perawatan saraf gigi untuk mempertahankan gigi asli Anda.
+                        </p>
+                    </div>
+                    <button onclick="selectService('Tambal Gigi Estetik / Perawatan Saluran Akar')" class="w-full py-2.5 px-4 rounded-xl bg-brand-50 hover:bg-brand-600 text-brand-700 hover:text-white font-semibold text-sm transition flex items-center justify-center gap-2">
+                        Booking Layanan Ini <i class="fa-solid fa-arrow-right text-xs"></i>
+                    </button>
+                </div>
+
+                <!-- Service 5 -->
+                <div class="bg-white p-7 rounded-2xl border border-slate-200/80 shadow-sm hover:shadow-lg transition flex flex-col justify-between">
+                    <div>
+                        <div class="w-12 h-12 rounded-2xl bg-teal-50 text-brand-600 flex items-center justify-center text-xl mb-5">
+                            <i class="fa-solid fa-gem"></i>
+                        </div>
+                        <h3 class="font-heading font-bold text-xl text-slate-900 mb-2">Veneer & Gigi Tiruan (Crown/Bridge)</h3>
+                        <p class="text-slate-600 text-sm leading-relaxed mb-6">
+                            Perbaikan bentuk dan estetika senyum serta pembuatan gigi tiruan cekat maupun lepasan yang presisi dan nyaman digunakan.
+                        </p>
+                    </div>
+                    <button onclick="selectService('Veneer / Gigi Tiruan')" class="w-full py-2.5 px-4 rounded-xl bg-brand-50 hover:bg-brand-600 text-brand-700 hover:text-white font-semibold text-sm transition flex items-center justify-center gap-2">
+                        Booking Layanan Ini <i class="fa-solid fa-arrow-right text-xs"></i>
+                    </button>
+                </div>
+
+                <!-- Service 6 -->
+                <div class="bg-white p-7 rounded-2xl border border-slate-200/80 shadow-sm hover:shadow-lg transition flex flex-col justify-between">
+                    <div>
+                        <div class="w-12 h-12 rounded-2xl bg-teal-50 text-brand-600 flex items-center justify-center text-xl mb-5">
+                            <i class="fa-solid fa-kit-medical"></i>
+                        </div>
+                        <h3 class="font-heading font-bold text-xl text-slate-900 mb-2">Pencabutan Gigi & Bedah Minor</h3>
+                        <p class="text-slate-600 text-sm leading-relaxed mb-6">
+                            Penanganan pencabutan gigi termasuk gigi bungsu terpendam (odontektomi) dengan prosedur minim nyeri dan pemulihan optimal.
+                        </p>
+                    </div>
+                    <button onclick="selectService('Pencabutan Gigi / Odontektomi')" class="w-full py-2.5 px-4 rounded-xl bg-brand-50 hover:bg-brand-600 text-brand-700 hover:text-white font-semibold text-sm transition flex items-center justify-center gap-2">
+                        Booking Layanan Ini <i class="fa-solid fa-arrow-right text-xs"></i>
+                    </button>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Testimonials Section -->
+    <section id="ulasan" class="py-16 sm:py-24 bg-white">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="text-center max-w-2xl mx-auto mb-12 space-y-3">
+                <span class="text-brand-600 font-semibold text-sm uppercase tracking-wider">Testimoni Pasien</span>
+                <h2 class="font-heading font-extrabold text-2xl sm:text-4xl text-slate-900">Apa Kata Pasien Kami?</h2>
+                <p class="text-slate-600 text-sm sm:text-base">Kepuasan dan kenyamanan pasien adalah prioritas utama dalam setiap pelayanan kami.</p>
+            </div>
+
+            <div class="grid md:grid-cols-3 gap-6">
+                <!-- Review 1 -->
+                <div class="p-6 rounded-2xl bg-slate-50 border border-slate-100 space-y-4">
+                    <div class="flex text-gold-400 text-sm gap-1">
+                        <i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i>
+                    </div>
+                    <p class="text-slate-700 text-sm leading-relaxed italic">
+                        "Kliniknya bersih, wangi, dan nyaman sekali. Dokternya sangat ramah dan menjelaskan kondisi gigi dengan detail sebelum tindakan. Scaling di sini sama sekali tidak terasa sakit."
+                    </p>
+                    <div class="flex items-center gap-3 pt-2">
+                        <div class="w-10 h-10 rounded-full bg-brand-600 text-white font-bold flex items-center justify-center text-sm">AM</div>
+                        <div>
+                            <p class="font-heading font-bold text-sm text-slate-900">Amanda M.</p>
+                            <p class="text-xs text-slate-500">Pasien Scaling & Konsultasi</p>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Review 2 -->
+                <div class="p-6 rounded-2xl bg-slate-50 border border-slate-100 space-y-4">
+                    <div class="flex text-gold-400 text-sm gap-1">
+                        <i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i>
+                    </div>
+                    <p class="text-slate-700 text-sm leading-relaxed italic">
+                        "Sangat terbantu karena buka sampai jam 9 malam, jadi bisa perawatan gigi sepulang kantor. Lokasinya di Megamas gampang dicari dan pelayanannya cepat."
+                    </p>
+                    <div class="flex items-center gap-3 pt-2">
+                        <div class="w-10 h-10 rounded-full bg-brand-700 text-white font-bold flex items-center justify-center text-sm">RK</div>
+                        <div>
+                            <p class="font-heading font-bold text-sm text-slate-900">Reza K.</p>
+                            <p class="text-xs text-slate-500">Pasien Tambal Estetik</p>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Review 3 -->
+                <div class="p-6 rounded-2xl bg-slate-50 border border-slate-100 space-y-4">
+                    <div class="flex text-gold-400 text-sm gap-1">
+                        <i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i>
+                    </div>
+                    <p class="text-slate-700 text-sm leading-relaxed italic">
+                        "Rekomendasi klinik gigi terbaik di Manado! Admin WhatsApp-nya fast response saat buat janji temu, tidak perlu antre lama di klinik."
+                    </p>
+                    <div class="flex items-center gap-3 pt-2">
+                        <div class="w-10 h-10 rounded-full bg-teal-600 text-white font-bold flex items-center justify-center text-sm">SL</div>
+                        <div>
+                            <p class="font-heading font-bold text-sm text-slate-900">Steffi L.</p>
+                            <p class="text-xs text-slate-500">Pasien Perawatan Ortodonti</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Booking & Location Section -->
+    <section id="reservasi" class="py-16 sm:py-24 bg-brand-900 text-white">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="grid lg:grid-cols-12 gap-12 items-start">
+                
+                <!-- Left Column: Clinic Info & Map -->
+                <div id="lokasi" class="lg:col-span-6 space-y-6">
+                    <span class="text-brand-200 font-semibold text-sm uppercase tracking-wider">Kunjungi Klinik Kami</span>
+                    <h2 class="font-heading font-extrabold text-2xl sm:text-4xl leading-tight">Jadwalkan Kunjungan Anda Hari Ini</h2>
+                    <p class="text-teal-100/90 text-sm sm:text-base leading-relaxed">
+                        Untuk menghindari waktu tunggu, kami menyarankan Anda melakukan reservasi jadwal terlebih dahulu melalui formulir di samping atau langsung via WhatsApp.
+                    </p>
+
+                    <div class="space-y-4 pt-2">
+                        <div class="flex items-start gap-4">
+                            <div class="w-10 h-10 rounded-xl bg-brand-700/80 flex items-center justify-center shrink-0 mt-0.5">
+                                <i class="fa-solid fa-location-dot text-brand-200"></i>
+                            </div>
+                            <div>
+                                <h4 class="font-heading font-bold text-base">Alamat Klinik</h4>
+                                <p class="text-sm text-teal-100/85">Ruko Smart 9, Kawasan Megamas, No. 12A, Kota Manado, Sulawesi Utara</p>
+                            </div>
+                        </div>
+
+                        <div class="flex items-start gap-4">
+                            <div class="w-10 h-10 rounded-xl bg-brand-700/80 flex items-center justify-center shrink-0 mt-0.5">
+                                <i class="fa-regular fa-clock text-brand-200"></i>
+                            </div>
+                            <div>
+                                <h4 class="font-heading font-bold text-base">Jam Operasional</h4>
+                                <p class="text-sm text-teal-100/85">Senin – Sabtu: 10.00 – 21.00 WITA</p>
+                                <p class="text-xs text-teal-200/70">Minggu: Tutup</p>
+                            </div>
+                        </div>
+
+                        <div class="flex items-start gap-4">
+                            <div class="w-10 h-10 rounded-xl bg-brand-700/80 flex items-center justify-center shrink-0 mt-0.5">
+                                <i class="fa-brands fa-whatsapp text-brand-200 text-lg"></i>
+                            </div>
+                            <div>
+                                <h4 class="font-heading font-bold text-base">Kontak & Reservasi</h4>
+                                <p class="text-sm text-teal-100/85">0822-4026-9191</p>
+                                <a href="https://instagram.com/dedentalmanado" target="_blank" rel="noopener noreferrer" class="text-xs text-brand-200 hover:underline">Instagram: @dedentalmanado</a>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Embedded Google Maps -->
+                    <div class="pt-2">
+                        <div class="rounded-2xl overflow-hidden border border-brand-700 shadow-lg h-56 bg-brand-800">
+                            <iframe 
+                                title="Lokasi DE Dental Clinic Manado"
+                                src="https://maps.google.com/maps?q=DE%20Dental%20Clinic%20Manado%2C%20Megamas&t=&z=16&ie=UTF8&iwloc=&output=embed" 
+                                class="w-full h-full border-0" 
+                                loading="lazy" 
+                                referrerpolicy="no-referrer-when-downgrade">
+                            </iframe>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Right Column: WhatsApp Booking Form -->
+                <div class="lg:col-span-6">
+                    <div class="bg-white text-slate-800 p-6 sm:p-8 rounded-3xl shadow-2xl">
+                        <h3 class="font-heading font-extrabold text-xl sm:text-2xl text-slate-900 mb-1">Formulir Reservasi Cepat</h3>
+                        <p class="text-sm text-slate-500 mb-6">Isi data singkat di bawah, pesan akan otomatis terhubung ke WhatsApp admin klinik.</p>
+
+                        <form id="bookingForm" class="space-y-4">
+                            <div>
+                                <label for="patientName" class="block text-xs font-semibold uppercase tracking-wider text-slate-600 mb-1.5">Nama Lengkap *</label>
+                                <input type="text" id="patientName" required placeholder="Contoh: Budi Santoso" class="w-full px-4 py-3 rounded-xl border border-slate-200 focus:border-brand-500 focus:ring-2 focus:ring-brand-500/20 outline-none text-sm transition">
+                            </div>
+
+                            <div class="grid sm:grid-cols-2 gap-4">
+                                <div>
+                                    <label for="serviceSelect" class="block text-xs font-semibold uppercase tracking-wider text-slate-600 mb-1.5">Pilih Layanan *</label>
+                                    <select id="serviceSelect" class="w-full px-4 py-3 rounded-xl border border-slate-200 focus:border-brand-500 focus:ring-2 focus:ring-brand-500/20 outline-none text-sm bg-white transition">
+                                        <option value="Konsultasi & Pemeriksaan Umum">Konsultasi & Pemeriksaan Umum</option>
+                                        <option value="Scaling & Pembersihan Karang Gigi">Scaling & Pembersihan Karang Gigi</option>
+                                        <option value="Teeth Whitening (Bleaching)">Teeth Whitening (Bleaching)</option>
+                                        <option value="Ortodonti / Pemasangan Behel">Ortodonti / Pemasangan Behel</option>
+                                        <option value="Tambal Gigi Estetik / Perawatan Saluran Akar">Tambal Gigi Estetik / Saluran Akar</option>
+                                        <option value="Veneer / Gigi Tiruan">Veneer / Gigi Tiruan</option>
+                                        <option value="Pencabutan Gigi / Odontektomi">Pencabutan Gigi / Odontektomi</option>
+                                    </select>
+                                </div>
+
+                                <div>
+                                    <label for="visitDate" class="block text-xs font-semibold uppercase tracking-wider text-slate-600 mb-1.5">Rencana Tanggal *</label>
+                                    <input type="date" id="visitDate" required class="w-full px-4 py-3 rounded-xl border border-slate-200 focus:border-brand-500 focus:ring-2 focus:ring-brand-500/20 outline-none text-sm transition">
+                                </div>
+                            </div>
+
+                            <div>
+                                <label for="visitTime" class="block text-xs font-semibold uppercase tracking-wider text-slate-600 mb-1.5">Preferensi Waktu Kunjungan</label>
+                                <select id="visitTime" class="w-full px-4 py-3 rounded-xl border border-slate-200 focus:border-brand-500 focus:ring-2 focus:ring-brand-500/20 outline-none text-sm bg-white transition">
+                                    <option value="Pagi / Siang (10.00 - 14.00 WITA)">Pagi / Siang (10.00 – 14.00 WITA)</option>
+                                    <option value="Sore (14.00 - 18.00 WITA)">Sore (14.00 – 18.00 WITA)</option>
+                                    <option value="Malam (18.00 - 21.00 WITA)">Malam (18.00 – 21.00 WITA)</option>
+                                </select>
+                            </div>
+
+                            <div>
+                                <label for="complaint" class="block text-xs font-semibold uppercase tracking-wider text-slate-600 mb-1.5">Keluhan / Catatan Tambahan (Opsional)</label>
+                                <textarea id="complaint" rows="3" placeholder="Ceritakan singkat keluhan gigi Anda..." class="w-full px-4 py-3 rounded-xl border border-slate-200 focus:border-brand-500 focus:ring-2 focus:ring-brand-500/20 outline-none text-sm transition"></textarea>
+                            </div>
+
+                            <!-- Inline Status Message Box (No alert()) -->
+                            <div id="formFeedback" class="hidden p-3.5 rounded-xl text-sm font-medium"></div>
+
+                            <button type="submit" class="w-full py-4 px-6 rounded-xl bg-brand-600 hover:bg-brand-700 text-white font-bold text-base shadow-lg shadow-brand-600/25 transition flex items-center justify-center gap-2.5">
+                                <i class="fa-brands fa-whatsapp text-xl"></i>
+                                Kirim Reservasi via WhatsApp
+                            </button>
+                        </form>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="bg-slate-950 text-slate-400 py-10 border-t border-slate-800">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 flex flex-col sm:flex-row justify-between items-center gap-4 text-sm">
+            <div class="flex items-center gap-2.5 text-white">
+                <i class="fa-solid fa-tooth text-brand-500 text-lg"></i>
+                <span class="font-heading font-bold">DE Dental Clinic Manado</span>
+            </div>
+            <p class="text-center sm:text-left text-xs text-slate-500">
+                Ruko Smart 9, Kawasan Megamas No. 12A, Manado • Telp/WA: 0822-4026-9191
+            </p>
+            <div class="flex items-center gap-4">
+                <a href="https://instagram.com/dedentalmanado" target="_blank" rel="noopener noreferrer" aria-label="Instagram" class="w-9 h-9 rounded-full bg-slate-900 hover:bg-brand-600 text-slate-300 hover:text-white flex items-center justify-center transition">
+                    <i class="fa-brands fa-instagram"></i>
+                </a>
+                <a href="https://wa.me/6282240269191" target="_blank" rel="noopener noreferrer" aria-label="WhatsApp" class="w-9 h-9 rounded-full bg-slate-900 hover:bg-brand-600 text-slate-300 hover:text-white flex items-center justify-center transition">
+                    <i class="fa-brands fa-whatsapp"></i>
+                </a>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Floating WhatsApp Button -->
+    <a href="https://wa.me/6282240269191?text=Halo%20DE%20Dental%20Clinic%20Manado,%20saya%20ingin%20bertanya%20mengenai%20jadwal%20perawatan%20gigi." target="_blank" rel="noopener noreferrer" aria-label="Chat WhatsApp" class="fixed bottom-5 right-5 z-40 bg-emerald-500 hover:bg-emerald-600 text-white w-14 h-14 rounded-full shadow-xl flex items-center justify-center text-2xl transition transform hover:scale-110">
+        <i class="fa-brands fa-whatsapp"></i>
+    </a>
+
+    <script>
+        // Toggle Mobile Menu
+        const mobileMenuBtn = document.getElementById('mobile-menu-btn');
+        const mobileMenu = document.getElementById('mobile-menu');
+
+        mobileMenuBtn.addEventListener('click', () => {
+            mobileMenu.classList.toggle('hidden');
+        });
+
+        // Close mobile menu when clicking a link
+        mobileMenu.querySelectorAll('a').forEach(link => {
+            link.addEventListener('click', () => {
+                mobileMenu.classList.add('hidden');
+            });
+        });
+
+        // Set default date to today
+        const dateInput = document.getElementById('visitDate');
+        if (dateInput) {
+            const today = new Date().toISOString().split('T')[0];
+            dateInput.setAttribute('min', today);
+            dateInput.value = today;
+        }
+
+        // Helper function to select a service card and scroll to booking form
+        function selectService(serviceName) {
+            const serviceSelect = document.getElementById('serviceSelect');
+            const reservasiSection = document.getElementById('reservasi');
+            
+            for (let i = 0; i < serviceSelect.options.length; i++) {
+                if (serviceSelect.options[i].value.includes(serviceName.split(' ')[0])) {
+                    serviceSelect.selectedIndex = i;
+                    break;
+                }
+            }
+            reservasiSection.scrollIntoView({ behavior: 'smooth' });
+        }
+
+        // Handle WhatsApp Booking Form Submission
+        const bookingForm = document.getElementById('bookingForm');
+        const formFeedback = document.getElementById('formFeedback');
+
+        bookingForm.addEventListener('submit', function(e) {
+            e.preventDefault();
+
+            const name = document.getElementById('patientName').value.trim();
+            const service = document.getElementById('serviceSelect').value;
+            const date = document.getElementById('visitDate').value;
+            const time = document.getElementById('visitTime').value;
+            const complaint = document.getElementById('complaint').value.trim();
+
+            if (!name || !date) {
+                formFeedback.textContent = 'Mohon lengkapi nama dan rencana tanggal kunjungan Anda.';
+                formFeedback.className = 'p-3.5 rounded-xl text-sm font-medium bg-red-50 text-red-700 border border-red-200';
+                formFeedback.classList.remove('hidden');
+                return;
+            }
+
+            // Format date to Indonesian readable format
+            const formattedDate = new Date(date).toLocaleDateString('id-ID', {
+                weekday: 'long',
+                year: 'numeric',
+                month: 'long',
+                day: 'numeric'
+            });
+
+            let message = `Halo Admin *DE Dental Clinic Manado*, saya ingin membuat janji temu perawatan gigi:\n\n`;
+            message += `• *Nama:* ${name}\n`;
+            message += `• *Layanan:* ${service}\n`;
+            message += `• *Tanggal:* ${formattedDate}\n`;
+            message += `• *Waktu:* ${time}\n`;
+            if (complaint) {
+                message += `• *Keluhan:* ${complaint}\n`;
+            }
+            message += `\nMohon konfirmasi ketersediaan jadwalnya. Terima kasih!`;
+
+            const clinicPhone = '6282240269191';
+            const whatsappUrl = `https://wa.me/${clinicPhone}?text=${encodeURIComponent(message)}`;
+
+            formFeedback.textContent = 'Mengarahkan ke WhatsApp DE Dental Clinic Manado...';
+            formFeedback.className = 'p-3.5 rounded-xl text-sm font-medium bg-emerald-50 text-emerald-700 border border-emerald-200';
+            formFeedback.classList.remove('hidden');
+
+            window.open(whatsappUrl, '_blank', 'noopener,noreferrer');
+        });
+    </script>
+</body>
+</html>
